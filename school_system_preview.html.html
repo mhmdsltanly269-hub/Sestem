@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>نظام المدرسة - نموذج واجهة</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    direction: rtl;
+}
+.sidebar {
+    width: 220px;
+    background-color: #0d6efd;
+    color: white;
+    height: 100vh;
+    position: fixed;
+    padding: 20px 0;
+}
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+.sidebar ul li {
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.sidebar ul li i {
+    margin-left: 10px;
+}
+.sidebar ul li:hover {
+    background-color: #0b5ed7;
+}
+.main {
+    margin-right: 220px;
+    padding: 40px;
+}
+.main h1 {
+    color: #0d6efd;
+}
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 200px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+.card i {
+    font-size: 40px;
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+.card h3 {
+    margin: 10px 0;
+}
+.card p {
+    font-size: 14px;
+    color: #555;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+}
+</style>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="sidebar">
+    <h2>نظام المدرسة</h2>
+    <ul>
+        <li><i class="fas fa-tachometer-alt"></i> Dashboard</li>
+        <li><i class="fas fa-upload"></i> Upload Content</li>
+        <li><i class="fas fa-user-check"></i> Attendance</li>
+        <li><i class="fas fa-graduation-cap"></i> Grades</li>
+        <li><i class="fas fa-users"></i> Students</li>
+        <li><i class="fas fa-sign-out-alt"></i> Logout</li>
+    </ul>
+</div>
+
+<div class="main">
+    <h1>مرحباً بك في النظام!</h1>
+    <div class="cards">
+        <div class="card">
+            <i class="fas fa-video"></i>
+            <h3>فيديوهات تعليمية</h3>
+            <p>عرض ورفع فيديوهات تعليمية للطلاب</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-file-alt"></i>
+            <h3>مذكرات واختبارات</h3>
+            <p>رفع مذكرات وملفات الاختبارات بسهولة</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-users"></i>
+            <h3>الحضور</h3>
+            <p>تسجيل حضور الطلاب ومتابعة نقاطهم</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-chart-line"></i>
+            <h3>الدرجات</h3>
+            <p>عرض الدرجات وتقارير أداء الطلاب</p>
+        </div>
+        <div class="card">
+            <i class="fas fa-link"></i>
+            <h3>روابط تعليمية</h3>
+            <p>إضافة روابط لمواقع تعليمية وفيديوهات خارجية</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
